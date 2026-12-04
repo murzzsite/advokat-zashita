@@ -34,5 +34,6 @@
 (function(){var els=[].slice.call(document.querySelectorAll('.js-fade'));function c(){els.forEach(function(e){if(!e.classList.contains('in')&&e.getBoundingClientRect().top<innerHeight*.95)e.classList.add('in')})}
 addEventListener('scroll',c,{passive:true});addEventListener('resize',c);c();setTimeout(c,300)})();
 </script>
+<script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"advokat-zashita",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
 </body>
 </html>
