@@ -1,7 +1,16 @@
 {
   "site": "https://advocatdenisaleksandrovichelkin.ru",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "kak-podat-zayavlenie-o-prestuplenii",
+      "path": "articles/kak-podat-zayavlenie-o-prestuplenii.md",
+      "title": "Как подать заявление о преступлении и добиться его проверки",
+      "description": "Куда подать заявление о преступлении, что в нём написать, какие сроки проверки по статьям 144 и 145 УПК РФ и что делать при отказе в возбуждении дела.",
+      "reading_time": "3 мин чтения",
+      "preview_url": "https://advocatdenisaleksandrovichelkin.ru/blog/preview/0eb898634208/kak-podat-zayavlenie-o-prestuplenii/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
