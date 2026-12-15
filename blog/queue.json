@@ -1,13 +1,8 @@
 {
   "site": "https://advocatdenisaleksandrovichelkin.ru",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "otkazali-v-vozbuzhdenii-ugolovnogo-dela",
-      "title": "Отказали в возбуждении уголовного дела: как прочитать постановление и обжаловать",
-      "date": "2026-12-15"
-    },
     {
       "slug": "spor-o-granicah-uchastka-s-sosedyami",
       "title": "Соседи и забор не на месте: как действовать в споре о границах участка",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "otkazali-v-vozbuzhdenii-ugolovnogo-dela",
+      "title": "Отказали в возбуждении уголовного дела: как прочитать постановление и обжаловать",
+      "url": "https://advocatdenisaleksandrovichelkin.ru/blog/otkazali-v-vozbuzhdenii-ugolovnogo-dela/",
+      "date": "2026-12-15"
+    },
     {
       "slug": "kak-podat-zayavlenie-o-prestuplenii",
       "title": "Как подать заявление о преступлении и добиться его проверки",
