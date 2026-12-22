@@ -1,13 +1,8 @@
 {
   "site": "https://advocatdenisaleksandrovichelkin.ru",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "spor-o-granicah-uchastka-s-sosedyami",
-      "title": "Соседи и забор не на месте: как действовать в споре о границах участка",
-      "date": "2026-12-22"
-    },
     {
       "slug": "vyzvali-na-dopros-svidetelem",
       "title": "Вызвали на допрос в качестве свидетеля: что знать до визита к следователю",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "spor-o-granicah-uchastka-s-sosedyami",
+      "title": "Соседи и забор не на месте: как действовать в споре о границах участка",
+      "url": "https://advocatdenisaleksandrovichelkin.ru/blog/spor-o-granicah-uchastka-s-sosedyami/",
+      "date": "2026-12-22"
+    },
     {
       "slug": "otkazali-v-vozbuzhdenii-ugolovnogo-dela",
       "title": "Отказали в возбуждении уголовного дела: как прочитать постановление и обжаловать",
